@@ -1,0 +1,7 @@
+{
+  "name": "cnc-pdf-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Allow-listed Cloudflare Worker PDF relay for CNC Tool Library PWA"
+}
